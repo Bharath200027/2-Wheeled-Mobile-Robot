@@ -1,0 +1,17 @@
+﻿<License>
+  <Id>c6d53029-7ea6-496f-8157-69ef9d97af9f</Id>
+  <Type>Standard</Type>
+  <Expiration>Wed, 11 Oct 2023 08:05:17 GMT</Expiration>
+  <Quantity>1</Quantity>
+  <ProductFeatures>
+    <Feature name="HolosuitSDK">true</Feature>
+    <Feature name="MotionCapture">true</Feature>
+    <Feature name="PluginsConnectivity">true</Feature>
+    <Feature name="MaxProfile">4</Feature>
+  </ProductFeatures>
+  <Customer>
+    <Name>Shashun University</Name>
+    <Email>support@holosuit.com</Email>
+  </Customer>
+  <Signature>MIGIAkIBGL69hudef87FWVLxe4vnvwoimVDUmoOU/4MIa31iGxHAqLPpNtOH4BURH8SYk+AYYIFRfjAMvRxZq7uJO7YREHACQgCmXWlP//4DXfphO9l4lsJChXTyFH8O+pCOlNAWYE/3pcdcOGl20GLp+H84METMileOCPMd7s/q81YHX+7r3kAEGA==</Signature>
+</License>
